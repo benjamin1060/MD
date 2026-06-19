@@ -1,0 +1,17 @@
+./slide
+slide
+.venv
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+*.log
+
+./data/*
+data/*
+
+*.jpg
+*.jpeg
+*.png

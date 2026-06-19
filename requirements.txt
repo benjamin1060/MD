@@ -1,0 +1,11 @@
+numpy
+psycopg2
+scikit-image
+opencv-python
+tqdm
+pgvector
+PyQt6
+matplotlib
+rembg
+scikit-learn
+joblib
